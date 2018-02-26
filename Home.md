@@ -1,4 +1,3 @@
-# Hiya and Welcome to Rock Bottom.
-So, this wiki is only getting made because I gave up on organizing the mess that is last semester's github files. It was too much of a hassle so I'm going to make this horrible, barely formatted atrocity and get it over with. If we're being entirely honest, I'm probably going to go back and delete all my other files so I can make something decent looking for this class. I mean the documentation was, I will admit, terrible and it's not like I _really_ need it anymore, so I should be fine getting that mess off of here. But not right now. I can't handle that at two in the morning.
-
-### _CYA!_
+# Finn's Wiki
+Finally got around to doing something with this.
+This is instead of actually writing the HTML/CSS, which is what I was going to do before realizing I was already really far behind and should just get it done asap.
