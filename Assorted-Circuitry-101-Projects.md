@@ -1,0 +1,1 @@
+For this cycle we just started getting introduced to how electronics work and how to construct circuits and the like.
