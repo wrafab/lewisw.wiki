@@ -1,0 +1,1 @@
+So in this unit we learned how to solder things. I think I either forgot pictures or forgot to finish the assignments because I can't find them on my computer so I'll update this page then.
