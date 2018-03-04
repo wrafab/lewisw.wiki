@@ -12,3 +12,17 @@ For this cycle we just started getting introduced to how electronics work and ho
 ![](https://lh3.googleusercontent.com/MnMxSfZodCN3SSP-qZ4ocbtvh-9MlVWVK9I6hzoent7OWJEYy9lW9W19_r9H0PNxh07zBTMwv3MwWLJc1b2girwiMwhYyoPwhg6w1is2jjXr92LywRGIXtEUj78faf48Krl9PqP2l_29DCRh1HnhI63idiQx9ca5RExPZ8Pcyju3qeoLB9seR2Vby6_Tax52mc6x-bsvR7VqXCw-S-ZSuJUQgCNnzA80B0ORJ1NBOVUlEKpek3b9Q7I1QFgCQuHNvSNQK-DdvqWYeL0n4uFbpa0AQGj00QD_rW9uBqgKv667GX47mFJpY5uy8oQYCG0NTOqX-GgbPkz5PnNRz5oLjxnunbxDz2NmByJ1YVsFnttoZVjnDiAlwgY9BPekeNpJeTROke3WgOXK96blARQwASAHg0m5qdFt0Yqo4bcojxDiAF9PvzaE4ibaIYSJEMM9ZdGHkcFO9f4AbNGhhKqB8bc63jxIZj016ouCnPgJKODABEvUYZ6aM326czVQ0p6_mXCfY9CKk8FI8jpWPF8DoY4k6YNtP2LiV27KyfMK-yd9raGt92RMy_SVNhjU1A7vwxKOwCVn1buLWLL1t7BVhO4NTDubI-U9-VpEeg=w692-h922-no)
 ![](https://lh3.googleusercontent.com/zSUj0I6X0zi0m0PAObqJnPiobf2OzQh6I5uPotUdnSvoY7cP2-Fkh5BHV65XldyEUJXJNIPDbbeunE-G_Jz46a6fwhDTn8KPsxF9QjY6yY_qxlGtzj8nA8ahiqpMv4Bo__H-aAtWywl12rBj3d4Sp-3hHZwhZ5eI2O4NJrwTQvZwBCA2hOXmpZFuQuRehql5_IhQZseUvkUuRUIN-F_0ipbNmJNqt7BVIe9S6TaAQcNwvyT__XtVLM90LSNjN9mnYf16gVRcaAu9gUSw5JvjiAQ8KYmpt6QptYCqHt1nJsMooHtTL_pDnR6P174WZy7e4inwcTSBZZjmOrwjKZr_doA-KwaWTrdsHui-j_t4P5kOjZSrzRR-yAkSLC8I-XuDt25u2QL_E1-F2uHp2ImDoXgdoLpf_YsuHfQpQgIB6Cw2EjKiFE_8FokektTz1sNKKwUN22_3jJ5-Hw_ateEGgt_sIUO6c7kmXiPvDIX7PHMYuq8Stb1iV72WkYeOdfiIJ_nzWR_E5FoLQ-cyDw0x6brwrYUdQZxT768KLc4D_EpaJmAWtbvhrAGV0mzQ_fB1ygwmQpGu2RuFOeoIeSxxMZoZKQSX-w6LSUoX_A=w692-h922-no)
 ![](https://lh3.googleusercontent.com/o2jmaDeFM5vvMxY7Y73069leQ9lnXLjh_3VeBei8YqkJlDAhhosccTd1eRnM74lHL6UsbsQIbr3mk6YZhtNa7V2sn9A_IjWNJHoMRogSwkZ-72eCTtZFk6J2YTfYmiIqFDMhwcPD6iPhDts_mBKhr7whqTTdfzojokftwN6Ij3wwIdoZZUKBUH2bQ37H044Pj5E-9-Cze3JF2WbPPD9xjfUSYNI8BMUVISJHb76dzf23qbul8icNltyqayO9WLcTaLjrp-8MWtvGFJiLrJM-11LliugSJ8pAY4Id-ciiaC1wSp7MpArAfb1P2XuUmnkuAYTIOb8E84cxZqAE4ShOGgHjklxT-QXGTAJDrDtZE9ZFhQ3vHTe_KDWYuyp_3jSHTzx_1HyFBYlTrOoHILZphm5qFxTwUt7y0pqU8aupWPvRtbQ8RvyeI6_Png90wMDcQ5EEBN0qYYiifo9uMY_XalgllG9YdkIUiLCXYGw_UpJ1XqG8zQfwpkFzZFyX5kQAwvq5rzPPw8QllucPVaYrwIs47cWDmfNin0lNTQ_5eau9eskUJF_EsIlZ7qy_madyFuDumWnLhyka99TO20YJik0TfhaIb6ee88lEuA=w692-h922-no)
+
+Now for the assigned questions:
+
+Capacitors store and release energy.
+Transistors amplify the electric current that runs through them, and they can also be used as a switch when it receives a current at the base, which is then sent through the emitter.
+Resistors add controlled amounts of resistance into a circuit, which can help keep other components from overheating.
+LED means Light Emitting Diode, and since it is a diode, it can only let current through from one end. LEDs are essentially little light bulbs.
+Diodes, as mentioned above, are a component that only allows electric current through the circuit from one direction, not both.
+A potentiometer is a type of resistor that allows you to manually adjust the current passing through.
+A breadboard allows you to make temporary circuits that are easily dismantled and requires no soldering.
+A multimeter is a device that measures voltage, current, and resistance.
+A switch allows circuits to be turned on and off by making a hole in the circuit when it is off and closing that hole when it is on.
+
+Voltage is a difference in charge between two points. Current is the rate at which the charge is flowing. Resistance is a material's tendency to resist the current. AC stands for Alternating Current, and the electric charge in this type changes direction periodically. In DC, or Direct Current, the electric charge only flows in one direction.
