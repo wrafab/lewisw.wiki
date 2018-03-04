@@ -1,1 +1,2 @@
-For this cycle we just started getting introduced to how electronics work and how to construct circuits and the like.
+For this cycle we just started getting introduced to how electronics work and how to construct circuits and the like. We had to take some pictures of circuits projects we did from the book.
+![](https://photos.google.com/album/AF1QipOoSucuLu3TDup3--4dZ6QIEZlknNhPFWaI12Wz/photo/AF1QipP71LpjVp7pXPvFBt0aCzxfuoAuwEF8PdFPvKOe)
